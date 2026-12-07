@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "title": "Benny and the Apple",
+  "profile": "vertical-short",
+  "stylePrefix": "Children’s picture-book illustration, wax crayon and colored-pencil cartoon, cute rounded simple shapes, bright yet soft colors, visible directional crayon strokes, grainy uneven coloring, clear paper texture, short repeated scribble strokes in grass and backgrounds. Warm, playful atmosphere. No text, letters, logos, watermarks, or interface elements.",
+  "visualBible": {
+    "anchorDescription": "Benny is a small brown bunny with long soft ears and a shy smile. Apple is a round bright-red fruit with tiny leaf, rosy cheeks, and a friendly smile. Both keep rounded silhouettes and visible wax-crayon texture.",
+    "mustKeep": ["small brown bunny", "round smiling red apple", "wax crayon paper texture", "no on-screen text"]
+  },
+  "scenes": [
+    {
+      "id": "01",
+      "title": "A bright surprise",
+      "english": "Benny Bunny found a bright red apple.",
+      "chinese": "本尼兔发现了一颗鲜红的苹果。",
+      "keywords": { "color": "bright red", "size": "small", "taste": "sweet", "verb": "found", "place": "meadow" },
+      "durationSeconds": 5,
+      "imagePrompt": "Keep the approved Benny and Apple anchor. Benny discovers Apple in a scribbly green meadow at sunrise, full body, clear foreground subject, vertical 3:4 composition.",
+      "motionPrompt": "Animate the supplied illustration for 5 seconds. Benny leans closer with curious eyes; Apple gives one gentle happy bounce; grass sways softly. Keep exact character design, stable camera, no new objects or text."
+    },
+    {
+      "id": "02",
+      "title": "A tiny hello",
+      "english": "Hello, said the apple with a little smile.",
+      "chinese": "“你好。”苹果带着小小的笑容说。",
+      "keywords": { "color": "red", "size": "tiny", "taste": "sweet", "verb": "smiled", "place": "meadow" },
+      "durationSeconds": 5,
+      "imagePrompt": "Keep the approved Benny and Apple anchor. Apple smiles and greets Benny while Benny kneels nearby in the same warm meadow, clear paper grain and repeated grass scribbles, vertical 3:4.",
+      "motionPrompt": "Animate for 5 seconds. Apple rocks gently as if speaking; Benny’s ears perk up and he gives a small nod. Keep all forms rounded, stable camera, no new characters or text."
+    },
+    {
+      "id": "03",
+      "title": "A rolling friend",
+      "english": "Benny rolled Apple along the soft green path.",
+      "chinese": "本尼沿着柔软的绿色小路推着苹果前进。",
+      "keywords": { "color": "green", "size": "round", "taste": "juicy", "verb": "rolled", "place": "path" },
+      "durationSeconds": 5,
+      "imagePrompt": "Keep the approved Benny and Apple anchor. Benny carefully rolls Apple along a soft green path through a meadow, clear direction of travel, repeated wax-crayon grass strokes, vertical 3:4.",
+      "motionPrompt": "Animate for 5 seconds. Benny gently rolls Apple forward; Apple makes two tiny bounces; the path and grass remain soft and hand-drawn. No added objects, words, or camera jump."
+    },
+    {
+      "id": "04",
+      "title": "A warm hill",
+      "english": "Together, they climbed a sunny yellow hill.",
+      "chinese": "他们一起爬上一座洒满阳光的黄色小山。",
+      "keywords": { "color": "yellow", "size": "round", "taste": "sweet", "verb": "climbed", "place": "hill" },
+      "durationSeconds": 5,
+      "imagePrompt": "Keep the approved Benny and Apple anchor. Benny and Apple climb a sunny yellow hill together, warm afternoon light, visible pastel crayon strokes, vertical 3:4 composition.",
+      "motionPrompt": "Animate for 5 seconds. Benny takes two gentle steps uphill while Apple rolls beside him; sun glow stays steady. Preserve character proportions, illustration style, and stable camera."
+    },
+    {
+      "id": "05",
+      "title": "Apple tree home",
+      "english": "At last, they saw an apple tree waving.",
+      "chinese": "终于，他们看见一棵苹果树在摇曳。",
+      "keywords": { "color": "leaf green", "size": "tall", "taste": "apple sweet", "verb": "waved", "place": "orchard" },
+      "durationSeconds": 5,
+      "imagePrompt": "Keep the approved Benny and Apple anchor. They look toward a friendly apple tree in a small orchard, scribbly leaf texture, soft bright colors, paper grain, vertical 3:4.",
+      "motionPrompt": "Animate for 5 seconds. Tree leaves sway softly; Benny points happily; Apple gives a hopeful tiny bounce. Keep character design and camera composition stable."
+    },
+    {
+      "id": "06",
+      "title": "Goodnight, friend",
+      "english": "Goodnight, Benny, whispered the happy apple.",
+      "chinese": "“晚安，本尼。”快乐的苹果轻声说。",
+      "keywords": { "color": "violet sky", "size": "small", "taste": "sweet", "verb": "whispered", "place": "orchard" },
+      "durationSeconds": 5,
+      "imagePrompt": "Keep the approved Benny and Apple anchor. Benny waves goodbye as Apple rests beneath its apple tree at twilight, violet-blue sky, warm glowing grass, visible wax-crayon texture, vertical 3:4.",
+      "motionPrompt": "Animate for 5 seconds. Benny gives one slow wave; Apple smiles softly; a few leaves move in the evening breeze. Gentle still camera, no new characters or text."
+    }
+  ]
+}
+

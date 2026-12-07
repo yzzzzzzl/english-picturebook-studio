@@ -1,0 +1,8 @@
+interface:
+  display_name: "English Picturebook Studio"
+  short_description: "Make bilingual story previews and animated picturebook videos"
+  brand_color: "#E2643C"
+  default_prompt: "Use $english-picturebook-studio to create an original English picturebook video. Reuse my preferences, show a narrated bilingual preview first, then produce the approved animation."
+policy:
+  allow_implicit_invocation: true
+

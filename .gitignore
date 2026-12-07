@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Local environment / secrets
+.env
+*.env.local
+*.env.*.local
+provider.env
+
+# Generated outputs
+outputs/
+*.mp4
+*.srt
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp

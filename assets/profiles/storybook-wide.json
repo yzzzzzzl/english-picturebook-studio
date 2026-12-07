@@ -1,0 +1,16 @@
+{
+  "id": "storybook-wide",
+  "ratio": "16:9",
+  "sceneCount": 6,
+  "targetDurationSeconds": 30,
+  "audienceAge": "5-9",
+  "englishLevel": "CEFR A1",
+  "captions": [
+    "en",
+    "zh"
+  ],
+  "defaultRoute": "local-motion-book",
+  "artRatio": "16:9",
+  "outputRatio": "16:9",
+  "timing": "narration-plus-pause"
+}
